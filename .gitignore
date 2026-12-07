@@ -1,0 +1,33 @@
+#entornos virtuales
+entornoIA/
+venv/
+.venv/
+env/
+ENV/
+
+# Bite-compiled / cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Empaquetado / build / metadata de setuptools
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# pesos de modelos y archivos generados
+*.npz
+*.npy
+*.pt
+*.pth
+*.h5
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
